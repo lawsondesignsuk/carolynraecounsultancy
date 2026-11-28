@@ -98,6 +98,7 @@
   }
 
   const isSmallScreen = window.matchMedia('(max-width: 760px)').matches;
+
   if (isSmallScreen) {
     const bookingForms = document.querySelectorAll('.booking-form');
 
