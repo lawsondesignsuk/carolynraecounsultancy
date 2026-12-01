@@ -54,232 +54,226 @@
           ]
         }
         </script>
-      </head>     
+      </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="header">
-    <div class="logo">
-      <a href="index.html"><img src="images/logo.webp" alt="Carolyn Rae Consultancy logo" width="62" height="62" fetchpriority="high" /></a>
+    <div class="header-inner">
+      <a class="logo" href="index.html"><img src="images/logo.webp" alt="Carolyn Rae Consultancy logo" width="56" height="56" fetchpriority="high" /></a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" type="button">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <nav class="nav">
-      <ul class="nav-list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" type="button">
-      <span></span><span></span><span></span>
-    </button>
   </header>
 
   <div class="mobile-menu" id="mobileMenu">
-    <button class="close-btn" id="closeMenu" aria-label="Close menu">&times;</button>
+    <button class="close-btn" id="closeMenu" aria-label="Close menu" type="button">&times;</button>
     <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-  </div>     
-
-  <main>
-    <section id="hero">
-        <div class="hero-content">
-        <p class="young-eyebrow">Counselling and Clinical Supervision</p>
-          <h1>Welcome to Carolyn Rae Consultancy!</h1>
-            <p class="lead">
-            I offer adult counselling, counselling for children and young people aged 8 and above, and clinical supervision. I provide a caring, supportive environment to help you feel heard and find a way forward.
-            </p>
-            <p class="subtext">
-              Let's begin your journey with the support that's right for you:
-            </p>
-            <a href="contact.html" class="hero-btn">
-              Start Your Journey
-            </a>
-        </div>
-      </section>
-
-      <section id="what-i-offer">
-        <div class="section-shell home-offer-shell">
-          <p class="young-eyebrow shell-eyebrow">Support Areas</p>
-          <h2>What I Can Offer</h2>
-          <p class="section-intro">Carolyn offers thoughtful, confidential adult counselling, children and young people counselling from age 8, and clinical supervision.</p>
-          <div class="offer-grid">
-            <div class="offer-item">
-              <img src="images/adult-counselling-icon.webp" alt="Adult Counselling Icon" width="68" height="68" loading="lazy" decoding="async" />
-              <h3>Adult Counselling</h3>
-              <p>Support for anxiety, depression, grief, and emotional wellbeing in a safe, confidential space.</p>
-              <a href="services.html#adult-counselling" class="offer-button">Learn about adult counselling</a>
-            </div>
-            <div class="offer-item">
-              <img src="images/adult-counselling-icon.webp" alt="Counselling support icon" width="68" height="68" loading="lazy" decoding="async" />
-              <h3>Children and Young People</h3>
-              <p>Age-appropriate counselling for children and young people aged 8 and above, helping them feel heard and find ways to manage what is troubling them.</p>
-              <a href="services.html#children-counselling" class="offer-button">Learn about children and young people counselling</a>
-            </div>
-            <div class="offer-item">
-              <img src="images/supervision-icon.webp" alt="Clinical supervision icon" width="68" height="68" loading="lazy" decoding="async" />
-              <h3>Clinical Supervision</h3>
-              <p>A confidential, reflective space for counsellors and practitioners to consider their work and professional practice.</p>
-              <a href="services.html#clinical-supervision" class="offer-button">Learn about clinical supervision</a>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-
-      <section id="about-me">
-        <div class="about-me-container">
-          <div class="about-me-image">
-            <img src="images/about-me.webp" alt="About me - Carolyn Rae Consultancy" width="2316" height="3088" loading="lazy" decoding="async">
-          </div>
-          <div class="about-me-text">
-            <h3 class="prefix">about me</h3>
-            <h2>Hello! I'm Carolyn Rae!</h2>
-            <p>
-              I'm an experienced, accredited counsellor offering adult counselling, counselling for children and young people aged 8 and above, and clinical supervision. I provide a calm, confidential space for support and reflection.
-            </p>
-            <a href="contact.html" class="hero-btn">Start Today</a>
-          </div>
-        </div>
-      </section>
-      
-
-      <section id="pricing">
-        <div class="section-shell pricing-shell">
-          <div class="pricing-header">
-            <p class="young-eyebrow shell-eyebrow">Pricing</p>
-            <h2>Simple, Transparent Pricing</h2>
-            <p>Initial assessments are free. Counselling is available in person or online; clinical supervision is £70 per session.</p>
-          </div>
-        
-          <div class="pricing-grid">
-            <div class="price-card">
-              <span class="price-chip">Individual</span>
-              <h3>Individual Counselling</h3>
-              <p>One-to-one support for adults experiencing anxiety, grief, trauma, and more.</p>
-              <p class="price">£60/session</p>
-            </div>
-            <div class="price-card">
-              <span class="price-chip">Ages 8+</span>
-              <h3>Children and Young People</h3>
-              <p>Free initial 30-minute assessment, followed by age-appropriate counselling sessions.</p>
-              <p class="price">£60/session</p>
-            </div>
-            <div class="price-card">
-              <span class="price-chip">For Practitioners</span>
-              <h3>Clinical Supervision</h3>
-              <p>Reflective clinical supervision for counsellors and practitioners.</p>
-              <p class="price">£70/session</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="appointment">
-        <div class="form-wrapper appointment-single-card">
-          <p class="young-eyebrow shell-eyebrow">Book Online</p>
-          <h2>Make an Appointment</h2>
-          <p class="form-intro">Choose your preferred date and time below. If you're unsure which service is right, select the closest option and add a short note.</p>
-          <ul class="appointment-inline-points">
-            <li>Free initial consultation</li>
-            <li>Confidential in-person or online sessions</li>
-            <li>Flexible weekday availability</li>
-          </ul>
-<form action="https://formspree.io/f/xjkrvnja" method="POST" class="booking-form">
-  <div class="form-row">
-    <div class="form-field">
-      <label for="home-name">Full Name</label>
-      <input id="home-name" type="text" name="name" placeholder="Your Name" required />
-    </div>
-    <div class="form-field">
-      <label for="home-email">Email Address</label>
-      <input id="home-email" type="email" name="email" placeholder="Email Address" required />
-    </div>
-  </div>
-  <div class="form-row">
-    <div class="form-field">
-      <label for="home-phone">Phone Number</label>
-      <input id="home-phone" type="tel" name="phone" placeholder="Phone Number" />
-    </div>
-    <div class="form-field">
-      <label for="home-service">Service Needed</label>
-      <select id="home-service" name="service">
-        <option value="">Select a service</option>
-        <option value="Adult Counselling">Adult Counselling</option>
-        <option value="Children and Young People Counselling">Children and Young People Counselling</option>
-        <option value="Clinical Supervision">Clinical Supervision</option>
-      </select>
-    </div>
-  </div>
-  <div class="form-row">
-    <div class="form-field">
-      <label for="home-date">Preferred Date</label>
-      <input id="home-date" type="date" name="preferred_date" required />
-    </div>
-    <div class="form-field">
-      <label for="home-time">Preferred Time</label>
-      <input id="home-time" type="time" name="preferred_time" required />
-    </div>
-  </div>
-  <div class="form-row full">
-    <div class="form-field">
-      <label for="home-message">What would you like support with?</label>
-      <textarea id="home-message" name="message" placeholder="Share a brief outline so I can prepare for our first conversation" rows="4"></textarea>
-    </div>
+    <a class="btn btn-primary" href="contact.html">Book a free consultation</a>
   </div>
 
-  <p class="form-note">All enquiries are confidential and I will respond as soon as possible.</p>
-  <button type="submit">Send Appointment Request</button>
-</form>
+  <main id="main">
+    <section class="hero hero--home">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="hero-note">Accredited counselling and clinical supervision</p>
+          <h1>Counselling to help you feel heard and find a way forward</h1>
+          <p class="lead">I offer adult counselling, counselling for children and young people aged 8 and above, and clinical supervision, in a caring and confidential space.</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="contact.html">Book a free consultation</a>
+            <a class="btn btn-ghost" href="services.html">See services</a>
+          </div>
         </div>
-        <section id="accreditation">
-            <div class="accreditation-wrapper">
-              <img src="images/bacp-logo.webp" alt="BACP Registered Counsellor" width="748" height="334" loading="lazy" decoding="async" />
-            </div>
-          </section>
-      </section>
-  </main>
-
-  <footer id="site-footer">
-    <div class="footer-content">
-      <div class="footer-brand">
-        <img src="images/logo.webp" alt="Carolyn Rae Consultancy Logo" width="90" height="90" loading="lazy" decoding="async" />
       </div>
-  
-      <div class="footer-links">
-        <h3>Pages</h3>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="contact.html">Contact</a></li>
+    </section>
+
+    <section id="what-i-offer">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What I can offer</h2>
+          <p>Thoughtful, confidential adult counselling, children and young people counselling from age 8, and clinical supervision.</p>
+        </div>
+        <div class="cards" data-swipe tabindex="0" role="region" aria-label="Services">
+        <article class="service-card">
+          <div class="service-art"><img src="images/services-hero-background.webp" alt="Watercolour of two people on a beach at sunset" width="1176" height="662" loading="lazy" decoding="async" style="object-position:80% 60%" /></div>
+          <div class="service-body">
+            <span class="service-for">For adults</span>
+            <h3>Adult counselling</h3>
+            <p>Confidential, integrative counselling for anxiety, depression, trauma, grief and other challenges. Together, we can build coping skills and find a way forward.</p>
+            <div class="service-foot">
+              <span class="service-price">£60 <small>per session</small></span>
+              <a class="text-link" href="services.html#adult-counselling">Book a session</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-art"><img src="images/contact-hero.webp" alt="Watercolour of a whale surfacing in a calm sea" width="1176" height="662" loading="lazy" decoding="async" style="object-position:30% 30%" /></div>
+          <div class="service-body">
+            <span class="service-for">Ages 8 and above</span>
+            <h3>Children and young people</h3>
+            <p>Age-appropriate counselling for children and young people aged 8 and above, using psychological and creative approaches to help them find their voice and feel heard.</p>
+            <div class="service-foot">
+              <span class="service-price">£60 <small>per session</small></span>
+              <a class="text-link" href="services.html#children-counselling">Find out more</a>
+            </div>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-art"><img src="images/hero-background.webp" alt="Watercolour of a lone figure walking along a beach beside cliffs" width="1176" height="662" loading="lazy" decoding="async" style="object-position:57% 64%" /></div>
+          <div class="service-body">
+            <span class="service-for">For practitioners</span>
+            <h3>Clinical supervision</h3>
+            <p>A confidential, reflective space for counsellors and practitioners to explore their work, client needs, professional practice and development.</p>
+            <div class="service-foot">
+              <span class="service-price">£70 <small>per session</small></span>
+              <a class="text-link" href="services.html#clinical-supervision">Find out more</a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-me" class="band-sand">
+      <div class="wrap about-grid">
+        <div class="about-photo">
+          <img src="images/about-me.webp" alt="Carolyn Rae, counsellor" width="2316" height="3088" loading="lazy" decoding="async" />
+        </div>
+        <div class="about-copy">
+          <h2>Hello, I'm Carolyn Rae</h2>
+          <p>I'm an experienced, accredited counsellor offering adult counselling, counselling for children and young people aged 8 and above, and clinical supervision. I provide a calm, confidential space for support and reflection.</p>
+          <a class="btn btn-primary" href="contact.html">Get in touch</a>
+          <img class="bacp" src="images/bacp-logo.webp" alt="BACP registered member, accredited register" width="748" height="334" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Simple, transparent pricing</h2>
+          <p>Initial assessments are free. Counselling is available in person or online.</p>
+        </div>
+        <ul class="price-list">
+          <li>
+            <div><h3>Adult counselling</h3><p>One-to-one support for anxiety, grief, trauma and more.</p></div>
+            <p class="price">£60 per session</p>
+          </li>
+          <li>
+            <div><h3>Children and young people, ages 8+</h3><p>A free 30-minute assessment, then age-appropriate counselling sessions.</p></div>
+            <p class="price">£60 per session</p>
+          </li>
+          <li>
+            <div><h3>Clinical supervision</h3><p>Reflective supervision for counsellors and practitioners.</p></div>
+            <p class="price">£70 per session</p>
+          </li>
         </ul>
       </div>
-  
-      <div class="footer-contact">
+    </section>
+
+    <section id="appointment" class="band-sand">
+      <div class="wrap book-grid">
+        <div class="book-intro">
+          <h2>Make an appointment</h2>
+          <p>Choose your preferred date and time. If you're unsure which service is right, pick the closest option and add a short note.</p>
+          <ul class="checks">
+            <li>Free initial consultation</li>
+            <li>Confidential, in person or online</li>
+            <li>Flexible weekday availability</li>
+          </ul>
+          <p class="call">Prefer to talk? Call <a class="text-link" href="tel:07516859531">07516 859531</a>.</p>
+        </div>
+          <form action="https://formspree.io/f/xjkrvnja" method="POST" class="form-card">
+            <h2>Appointment request</h2>
+            <div class="form-grid">
+              <div class="field">
+                <label for="home-name">Full name</label>
+                <input id="home-name" type="text" name="name" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="home-email">Email address</label>
+                <input id="home-email" type="email" name="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="home-phone">Phone number <span class="opt">(optional)</span></label>
+                <input id="home-phone" type="tel" name="phone" autocomplete="tel" />
+              </div>
+              <div class="field">
+                <label for="home-service">Service needed</label>
+                <select id="home-service" name="service">
+                  <option value="">Select a service</option>
+                  <option value="Adult Counselling">Adult counselling</option>
+                  <option value="Children and Young People Counselling">Children and young people counselling</option>
+                  <option value="Clinical Supervision">Clinical supervision</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="home-date">Preferred date</label>
+                <input id="home-date" type="date" name="preferred_date" required />
+              </div>
+              <div class="field">
+                <label for="home-time">Preferred time</label>
+                <input id="home-time" type="time" name="preferred_time" required />
+              </div>
+              <div class="field field-full">
+                <label for="home-message">What would you like support with? <span class="opt">(optional)</span></label>
+                <textarea id="home-message" name="message" rows="4" placeholder="A brief outline is plenty. It helps me prepare for our first conversation."></textarea>
+              </div>
+              <p class="form-note">All enquiries are confidential and I will respond as soon as possible.</p>
+              <button class="btn btn-primary" type="submit">Send appointment request</button>
+            </div>
+          </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <img src="images/logo.webp" alt="Carolyn Rae Consultancy logo" width="84" height="84" loading="lazy" decoding="async" />
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
         <h3>Contact</h3>
         <p>Phone: <a href="tel:07516859531">07516 859531</a></p>
         <p>Email: <a href="mailto:carolynraeconsultancy@gmail.com">carolynraeconsultancy@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/rae.carolyn/" target="_blank" rel="noopener">Instagram</a> &nbsp;|&nbsp; <a href="https://www.facebook.com/people/Carolyn-Rae-Consultancy/pfbid0P9miPhYhhSudperFJWwA8hjKfhy1U7okatfe4DuD9kwDvXTEma7rCwYDrVSy9APql/" target="_blank" rel="noopener">Facebook</a></p>
       </div>
     </div>
-  
     <div class="footer-bottom">
-      <p>&copy; 2025 Carolyn Rae Consultancy. All Rights Reserved.</p>
+      <p>&copy; 2026 Carolyn Rae Consultancy. All rights reserved.</p>
       <p>Website by <a href="https://www.lawsondesigns.net" target="_blank" rel="noopener">Lawson Designs</a></p>
     </div>
   </footer>
 
-  <div class="cta-popup-backdrop" id="ctaPopupBackdrop"></div>
-  <aside class="cta-popup" id="ctaPopup" aria-live="polite" aria-label="Book a consultation">
-    <button class="close-popup" id="closePopup" aria-label="Close call to action">&times;</button>
-    <h3>Take the First Step at No Cost</h3>
+  <aside class="cta-popup" id="ctaPopup" aria-label="Book a free assessment">
+    <button class="close-popup" id="closePopup" aria-label="Close" type="button">&times;</button>
+    <h3>Take the first step at no cost</h3>
     <p>Book your free initial assessment and begin in a calm, supportive space where you can feel heard and understood.</p>
     <div class="cta-popup-actions">
-      <a href="contact.html" class="hero-btn">Book Your Free Assessment</a>
-      <button type="button" class="secondary-btn" id="dismissPopup">Not Now</button>
+      <a href="contact.html" class="btn btn-primary">Book a free assessment</a>
+      <button type="button" class="btn btn-outline" id="dismissPopup">Not now</button>
     </div>
   </aside>
 
   <script src="script.js"></script>
-  
 </body>
 </html>
