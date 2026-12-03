@@ -227,7 +227,7 @@ main > section { padding-block: var(--section); }
 .hero--home { background-image: url('images/hero-background.webp'); }
 .hero--contact { background-image: url('images/contact-hero.webp'); min-height: min(46vh, 420px); }
 .hero-copy { max-width: 38rem; }
-.hero-note { font-weight: 600; margin-bottom: 1rem; color: var(--peach); }
+.hero-note { font: 600 1rem/1.7 'Manrope', system-ui, sans-serif; margin-bottom: 1rem; color: var(--peach); }
 .lead { margin-top: 1.25rem; font-size: clamp(1.08rem, 2vw, 1.25rem); color: rgba(255, 255, 255, .93); }
 
 .page-head { background: var(--sand); }
